@@ -1,3 +1,5 @@
 **/.DS_Store
 **/identity.h
+!/identity.h
+**/identity.local.h
 build/

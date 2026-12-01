@@ -41,17 +41,24 @@ script compiles first and uploads only if compilation succeeds.
 
 ## Arduino IDE and credentials
 
-Open `OMEGA72_VGA_CameraPairs.ino` from this folder in Arduino IDE. The ZIP
-supplied for this project also contains a private `identity.h` used by the
-online upload workflow. That file is kept on the local Mac and ignored by Git;
-it is deliberately absent from this public source repository. If the upload
-workflow requires it, keep a local copy next to the sketch.
+Open `OMEGA72_VGA_CameraPairs.ino` from this folder in Arduino IDE. The repo
+includes an `identity.h` tab with placeholders, so a GitHub download has the
+same two-file sketch layout as the supplied ZIP. The placeholder file contains
+no real credentials. Before using an upload workflow that requires identity
+values, replace `YOUR_HARDWARE_ID_HERE` and `YOUR_UPLOAD_PASSWORD_HERE` with the
+values issued for your MicroLab/QUEST setup. Do not commit a file after putting
+real credentials in it.
+
+On the project owner's Mac, private values are preserved in the ignored local
+file `identity.local.h`. A downloaded copy does not include that private file;
+each user must enter their own assigned values.
 
 ## Repository layout
 
 ```text
 OMEGA72_VGA_CameraPairs/
 ├── OMEGA72_VGA_CameraPairs.ino
+├── identity.h                 safe placeholder for the Arduino IDE tab
 ├── libraries/MicroLab/       required MicroLab library source
 ├── scripts/                  terminal compile, upload, and port helpers
 ├── .gitignore
