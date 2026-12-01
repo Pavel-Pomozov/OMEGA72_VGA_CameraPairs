@@ -3,7 +3,7 @@
 set -euo pipefail
 
 repo_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-sketch_dir="${SKETCH_DIR:-$repo_dir}"
+sketch_dir="${SKETCH_DIR:-$repo_dir/OMEGA72_VGA_CameraPairs}"
 if [[ "$sketch_dir" != /* ]]; then
   sketch_dir="$repo_dir/$sketch_dir"
 fi
