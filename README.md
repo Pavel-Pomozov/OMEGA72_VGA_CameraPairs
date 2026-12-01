@@ -4,6 +4,12 @@ This repository contains one MicroLab Arduino sketch: `OMEGA72_VGA_CameraPairs.i
 It captures a photo with two external red LEDs, then a photo with the camera's
 built-in flash. The Hydrogel experiment firmware lives in a separate repository.
 
+For the original two-tab Arduino folder layout, download the
+[OMEGA72_VGA_CameraPairs.zip](https://github.com/Pavel-Pomozov/OMEGA72_VGA_CameraPairs/releases/latest/download/OMEGA72_VGA_CameraPairs.zip)
+release asset. GitHub's **Code → Download ZIP** includes the whole source repo
+instead. Both downloads include only the safe placeholder identity file, never
+private upload credentials.
+
 ## Hardware and timing
 
 - GPIO 5 and 6 control the external red LEDs. Use suitable resistors or LED
